@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.warroomhockeygame.app",
+      "sha256_cert_fingerprints": [
+        "E3:37:AC:DD:51:18:07:E1:1F:1A:8B:A3:69:49:AE:6E:68:FA:0B:F5:67:B6:18:74:D6:63:5A:8E:CD:3C:C1:E2",
+        "D4:1C:C5:BB:70:72:9C:A1:CE:98:B4:B8:3B:2B:E2:86:F8:D1:00:9A:80:F5:8E:BE:E7:93:B7:0E:BF:59:3A:7E",
+        "1E:75:90:8F:57:9E:BA:21:8B:7D:9B:A2:0D:13:A9:47:3E:DC:E4:28:E0:D7:CC:23:E4:81:9C:52:64:3D:72:4C",
+        "3F:12:2D:2F:7E:C0:5B:A3:CE:53:CC:55:49:7A:A3:54:BD:E0:0F:FD:59:39:D2:5B:6F:EA:8D:25:8B:92:A6:86"
+      ]
+    }
+  }
+]
